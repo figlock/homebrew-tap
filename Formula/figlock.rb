@@ -1,22 +1,22 @@
 class Figlock < Formula
   desc "Headless, agent-aware password manager"
   homepage "https://figlock.com"
-  version "0.5.1"
+  version "0.6.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
-    url "https://github.com/figlock/figlock/releases/download/v0.5.1/figlock-0.5.1-universal-apple-darwin.tar.gz"
-    sha256 "66e49de726034e0a87324b4a0a324aa64bf1a30dd062167fee70610fbe437a76"
+    url "https://github.com/figlock/figlock/releases/download/v0.6.0/figlock-0.6.0-universal-apple-darwin.tar.gz"
+    sha256 "e9fd4e026095033fe6320b5ec94a8e8c3ee5fc7c5a78306641e25d622ffd7744"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/figlock/figlock/releases/download/v0.5.1/figlock-0.5.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "20fab548a32aa69aa575630b5c94aed599c07c8b213d32a7873d55748b205b88"
+      url "https://github.com/figlock/figlock/releases/download/v0.6.0/figlock-0.6.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "b89ea0e7464be64e28cbf16aebf7a05e8b90344616796cdaaf11e9d66b611299"
     end
     on_arm do
-      url "https://github.com/figlock/figlock/releases/download/v0.5.1/figlock-0.5.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "e4ee0720b653ff9012ae7939a4403a026c51d8c5a7026d42cc02b5f6fbff8927"
+      url "https://github.com/figlock/figlock/releases/download/v0.6.0/figlock-0.6.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "eab6ac0db39c4aa0aaddeddf1a59d32db560293884349b23f35373a58aa2752e"
     end
   end
 
